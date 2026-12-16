@@ -19,10 +19,3 @@ The program uses Windows console commands and the conio.h keyboard functions. A 
 
 This is the original submission. Windows runtime testing is pending.
 One exit-confirmation path restarts the program after displaying the exit message.
-
-## Manual test checklist
-
-- [ ] Select two plain Turkish coffees and check that the total is 80 TL.
-- [ ] Pay the exact amount, then repeat with insufficient and excess payment.
-- [ ] Check the menu after cancelling an exit request.
-- [ ] Confirm that choosing to exit actually ends the program.
